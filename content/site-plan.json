@@ -1666,6 +1666,35 @@
       "localizedPaths": {
         "en": "/en/blog/fonds-par-region/namur-invest-namur-province-fund"
       }
+    },
+    {
+      "slug": "spin-off-universitaire",
+      "categorie": "start-up-et-scale-up",
+      "cluster": "c-innovation",
+      "type": "pratique",
+      "owns": [
+        "spin off universitaire",
+        "créer une spin-off",
+        "financement spin-off université"
+      ],
+      "questions": [
+        "Comment se finance une spin-off universitaire ?",
+        "Combien de parts l'université garde-t-elle ?",
+        "Quel fonds pour le premier tour d'une spin-off ?"
+      ],
+      "status": "published",
+      "priority": 3,
+      "persona": "chercheur fondateur de spin-off",
+      "brands": [
+        "Theodorus",
+        "VIVES",
+        "Noshaq Spin-offs",
+        "IMBC Spinnova",
+        "ORSA"
+      ],
+      "localizedPaths": {
+        "en": "/en/blog/start-up-et-scale-up/university-spin-off-belgium"
+      }
     }
   ],
   "budget": {

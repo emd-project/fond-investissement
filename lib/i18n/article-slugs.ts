@@ -55,6 +55,7 @@ export const articleSlugFrToEn: Record<string, string> = {
   'le-fonds-a-t-il-un-droit-de-veto': 'does-the-fund-have-a-veto',
   'family-office-belgique': 'family-offices-belgium',
   'namur-invest': 'namur-invest-namur-province-fund',
+  'spin-off-universitaire': 'university-spin-off-belgium',
 }
 
 /** Réciproque EN → FR (dérivée automatiquement). */
