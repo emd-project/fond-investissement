@@ -56,6 +56,7 @@ export const articleSlugFrToEn: Record<string, string> = {
   'family-office-belgique': 'family-offices-belgium',
   'namur-invest': 'namur-invest-namur-province-fund',
   'spin-off-universitaire': 'university-spin-off-belgium',
+  'obligation-convertible-pme': 'convertible-bond-sme-belgium',
 }
 
 /** Réciproque EN → FR (dérivée automatiquement). */

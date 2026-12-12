@@ -1203,25 +1203,36 @@
       ]
     },
     {
-      "slug": "pret-convertible",
+      "slug": "obligation-convertible-pme",
       "categorie": "fonds-propres-ou-dette",
       "cluster": "c-instruments",
-      "type": "info",
+      "type": "question",
       "owns": [
+        "obligation convertible",
         "prêt convertible",
+        "obligation convertible en action",
         "obligation convertible pme"
       ],
       "questions": [
-        "Comment un prêt convertible devient-il du capital ?",
-        "À quel prix se fait la conversion ?"
+        "Qui décide de convertir, le dirigeant ou le fonds ?",
+        "À quel prix se fait la conversion ?",
+        "Que se passe-t-il à l'échéance si personne ne convertit ?",
+        "Faut-il passer chez le notaire en SRL ?"
       ],
-      "status": "planned",
+      "status": "published",
       "priority": 3,
       "persona": "dirigeant de PME",
       "brands": [
         "ORSA",
-        "Wallonie Entreprendre"
-      ]
+        "finance&invest.brussels",
+        "Wallonie Entreprendre",
+        "Invest.BW",
+        "Namur Invest",
+        "Sambrinvest"
+      ],
+      "localizedPaths": {
+        "en": "/en/blog/fonds-propres-ou-dette/convertible-bond-sme-belgium"
+      }
     },
     {
       "slug": "dette-mezzanine",
@@ -1695,6 +1706,134 @@
       "localizedPaths": {
         "en": "/en/blog/start-up-et-scale-up/university-spin-off-belgium"
       }
+    },
+    {
+      "slug": "pret-participatif",
+      "categorie": "fonds-propres-ou-dette",
+      "cluster": "c-instruments",
+      "type": "info",
+      "owns": [
+        "prêt participatif",
+        "prêt participatif entreprise"
+      ],
+      "questions": [
+        "Comment fonctionne un prêt participatif ?",
+        "Que coûte-t-il quand les résultats baissent ?"
+      ],
+      "status": "planned",
+      "priority": 3,
+      "persona": "PME à résultats variables",
+      "brands": [
+        "Sambrinvest",
+        "ORSA"
+      ]
+    },
+    {
+      "slug": "clause-de-preemption",
+      "categorie": "lever-des-fonds",
+      "cluster": "c-lever",
+      "type": "info",
+      "owns": [
+        "clause de préemption",
+        "droit de préemption pacte d'actionnaires"
+      ],
+      "questions": [
+        "Que permet une clause de préemption ?",
+        "À quel prix le fonds peut-il préempter vos actions ?"
+      ],
+      "status": "planned",
+      "priority": 3,
+      "persona": "dirigeant actionnaire",
+      "brands": [
+        "Noshaq",
+        "ORSA"
+      ]
+    },
+    {
+      "slug": "vocabulaire-de-la-dette-hybride",
+      "categorie": "comprendre-les-fonds",
+      "cluster": "c-comprendre",
+      "type": "info",
+      "owns": [
+        "covenant bancaire",
+        "intérêts pik",
+        "subordination définition"
+      ],
+      "questions": [
+        "Qu'est-ce qu'un covenant bancaire ?",
+        "Que veut dire PIK ?"
+      ],
+      "status": "planned",
+      "priority": 3,
+      "persona": "dirigeant de PME",
+      "brands": [
+        "BNP Paribas Fortis",
+        "Belfius",
+        "ING Belgique"
+      ]
+    },
+    {
+      "slug": "leasing-immobilier-ou-credit",
+      "categorie": "fonds-propres-ou-dette",
+      "cluster": "c-instruments",
+      "type": "face-a-face",
+      "owns": [
+        "leasing immobilier professionnel",
+        "société de leasing immobilier"
+      ],
+      "questions": [
+        "Leasing immobilier ou crédit pour le bâtiment de la PME ?",
+        "Quels invests proposent du leasing immobilier ?"
+      ],
+      "status": "planned",
+      "priority": 3,
+      "persona": "PME qui construit son bâtiment",
+      "brands": [
+        "Namur Invest",
+        "BNP Paribas Fortis",
+        "KBC"
+      ]
+    },
+    {
+      "slug": "rembourser-un-pret-subordonne-avant-terme",
+      "categorie": "fonds-propres-ou-dette",
+      "cluster": "c-instruments",
+      "type": "question",
+      "owns": [
+        "prêt subordonné remboursement anticipé"
+      ],
+      "questions": [
+        "Le prêt subordonné est-il remboursable avant terme ?",
+        "Quelle indemnité de remploi ?"
+      ],
+      "status": "planned",
+      "priority": 3,
+      "persona": "PME rentable",
+      "brands": [
+        "ORSA",
+        "Wallonie Entreprendre"
+      ]
+    },
+    {
+      "slug": "invest-entreprise-en-difficulte",
+      "categorie": "fonds-par-region",
+      "cluster": "c-region",
+      "type": "question",
+      "owns": [
+        "entreprise en difficulté financement invest"
+      ],
+      "questions": [
+        "Un invest peut-il entrer dans une entreprise en difficulté ?",
+        "Quels outils régionaux pour une PME en redressement ?"
+      ],
+      "status": "planned",
+      "priority": 3,
+      "persona": "dirigeant de PME en difficulté",
+      "brands": [
+        "Wallonie Entreprendre",
+        "Sambrinvest",
+        "finance&invest.brussels"
+      ]
     }
   ],
   "budget": {
