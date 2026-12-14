@@ -1815,25 +1815,37 @@
       ]
     },
     {
-      "slug": "invest-entreprise-en-difficulte",
+      "slug": "financement-entreprise-en-difficulte",
       "categorie": "fonds-par-region",
       "cluster": "c-region",
       "type": "question",
       "owns": [
-        "entreprise en difficulté financement invest"
+        "financement entreprise en difficulté",
+        "entreprise en difficulté au sens européen",
+        "aide entreprise en difficulté wallonie",
+        "prêt entreprise en difficulté"
       ],
       "questions": [
         "Un invest peut-il entrer dans une entreprise en difficulté ?",
-        "Quels outils régionaux pour une PME en redressement ?"
+        "Quand une PME est-elle en difficulté au sens européen ?",
+        "Que propose Wallonie Entreprendre pour le sauvetage et la restructuration ?",
+        "Un fonds privé peut-il entrer à la place ?"
       ],
-      "status": "planned",
+      "status": "published",
       "priority": 3,
       "persona": "dirigeant de PME en difficulté",
       "brands": [
         "Wallonie Entreprendre",
-        "Sambrinvest",
-        "finance&invest.brussels"
-      ]
+        "Invest.BW",
+        "Noshaq",
+        "finance&invest.brussels",
+        "ORSA",
+        "UCM",
+        "BECI"
+      ],
+      "localizedPaths": {
+        "en": "/en/blog/fonds-par-region/financing-a-company-in-difficulty"
+      }
     }
   ],
   "budget": {
