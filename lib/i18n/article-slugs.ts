@@ -58,6 +58,7 @@ export const articleSlugFrToEn: Record<string, string> = {
   'spin-off-universitaire': 'university-spin-off-belgium',
   'obligation-convertible-pme': 'convertible-bond-sme-belgium',
   'financement-entreprise-en-difficulte': 'financing-a-company-in-difficulty',
+  'holding-de-reprise': 'acquisition-holding-company',
 }
 
 /** Réciproque EN → FR (dérivée automatiquement). */

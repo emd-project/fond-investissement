@@ -1366,19 +1366,31 @@
       "type": "pratique",
       "owns": [
         "holding de reprise",
-        "rachat entreprise holding"
+        "créer une holding pour racheter une société",
+        "rachat entreprise holding",
+        "financement reprise entreprise",
+        "racheter une entreprise sans apport"
       ],
       "questions": [
         "Pourquoi passer par une holding de reprise ?",
-        "Comment la dette d'acquisition est-elle remboursée ?"
+        "Combien la PME peut-elle verser chaque année ?",
+        "Quel montage de financement tient la route ?",
+        "La PME rachetée peut-elle garantir le prêt de la holding ?",
+        "Quand les intérêts de la holding font-ils baisser l'impôt ?"
       ],
-      "status": "planned",
+      "status": "published",
       "priority": 3,
       "persona": "repreneur de PME",
       "brands": [
         "Wallonie Entreprendre",
-        "BNP Paribas Fortis"
-      ]
+        "ORSA",
+        "Namur Invest",
+        "finance&invest.brussels",
+        "PMV"
+      ],
+      "localizedPaths": {
+        "en": "/en/blog/reprise-et-transmission/acquisition-holding-company"
+      }
     },
     {
       "slug": "augmentation-de-capital-srl",
