@@ -1470,19 +1470,30 @@
       "type": "question",
       "owns": [
         "un fonds peut-il me forcer à vendre",
-        "clause drag along pme"
+        "clause drag along pme",
+        "clause de sortie forcée",
+        "exclusion d'un actionnaire"
       ],
       "questions": [
-        "Un fonds peut-il me forcer à vendre mes parts ?",
-        "Dans quels cas la sortie forcée joue-t-elle ?"
+        "Dans quels cas la sortie forcée joue-t-elle ?",
+        "À quel prix peut-on vous faire vendre ?",
+        "Peut-on refuser une fois la clause signée ?",
+        "Un juge peut-il m'exclure de ma société ?",
+        "Quel fonds aura besoin de vendre, et quand ?"
       ],
-      "status": "planned",
+      "status": "published",
       "priority": 3,
       "persona": "dirigeant de PME",
       "brands": [
         "ORSA",
-        "Noshaq"
-      ]
+        "Invest.BW",
+        "Theodorus",
+        "BNP Paribas Fortis",
+        "finance&invest.brussels"
+      ],
+      "localizedPaths": {
+        "en": "/en/blog/lever-des-fonds/can-a-fund-force-me-to-sell"
+      }
     },
     {
       "slug": "le-fonds-a-t-il-un-droit-de-veto",

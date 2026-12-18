@@ -59,6 +59,7 @@ export const articleSlugFrToEn: Record<string, string> = {
   'obligation-convertible-pme': 'convertible-bond-sme-belgium',
   'financement-entreprise-en-difficulte': 'financing-a-company-in-difficulty',
   'holding-de-reprise': 'acquisition-holding-company',
+  'un-fonds-peut-il-me-forcer-a-vendre': 'can-a-fund-force-me-to-sell',
 }
 
 /** Réciproque EN → FR (dérivée automatiquement). */
