@@ -75,5 +75,71 @@
       "Wood-panelled study in a family house: leather armchair, closed portfolio on the desk, framed family photos and a brass lamp",
       "White-haired man and a woman in her thirties walking through a metalworking shop, he points at a machine"
     ]
+  },
+  "namur-invest": {
+    "cat": "fonds-par-region",
+    "fr": [
+      "Dirigeant d'une cinquantaine d'années et chargée d'affaires relisant un tableau de remboursement à une table en bois, la citadelle de Namur par la fenêtre",
+      "Responsable d'atelier en gilet prune, un classeur sous le bras, regardant des techniciens installer une nouvelle machine"
+    ],
+    "en": [
+      "Business owner in his fifties and a loan officer reviewing a repayment schedule at a wooden table, Namur citadel through the window",
+      "Workshop manager in a plum cardigan, folder under her arm, watching technicians install a new machine"
+    ]
+  },
+  "spin-off-universitaire": {
+    "cat": "start-up-et-scale-up",
+    "fr": [
+      "Jeune chercheuse en blouse blanche, un carnet de laboratoire relié contre elle, dans un couloir de laboratoire universitaire",
+      "Trois personnes autour d'une table en chêne dans un bureau universitaire, l'une pointe une colonne d'un tableau imprimé"
+    ],
+    "en": [
+      "Young researcher in a white lab coat holding a bound lab notebook in a university laboratory corridor",
+      "Three people around an oak table in a university office, one pointing at a column of a printed table"
+    ]
+  },
+  "obligation-convertible-pme": {
+    "cat": "fonds-propres-ou-dette",
+    "fr": [
+      "Deux documents vierges sur un bureau ivoire, l'un noué d'un ruban prune, l'autre à bordure guillochée, un stylo plume en laiton posé en travers",
+      "Notaire en veste prune tamponnant un acte face à un dirigeant de PME, dans une étude tapissée de livres reliés"
+    ],
+    "en": [
+      "Two blank documents on an ivory desk, one tied with a plum ribbon, the other with an engraved border, a brass fountain pen laid across them",
+      "Notary in a plum jacket stamping a deed opposite an SME director, in a study lined with bound books"
+    ]
+  },
+  "financement-entreprise-en-difficulte": {
+    "cat": "fonds-par-region",
+    "fr": [
+      "Dirigeant fatigué, tard le soir, la tête dans la main devant un registre ouvert, des factures étalées et une calculatrice",
+      "Conseillère et chef d'entreprise devant un tableau de liège couvert d'un calendrier et d'un plan de trésorerie imprimé"
+    ],
+    "en": [
+      "Tired business owner late in the evening, head in hand, over an open ledger, spread invoices and a calculator",
+      "Advisor and company owner in front of a cork board covered with a calendar and a printed cash-flow plan"
+    ]
+  },
+  "holding-de-reprise": {
+    "cat": "reprise-et-transmission",
+    "fr": [
+      "Vue de dessus : deux chemises en toile, verte et bleue, liées par un ruban prune, à côté d'un registre relié en cuir et d'un trombone en laiton",
+      "Repreneur et cédant en blouse blanche traversant une petite usine agroalimentaire, le cédant désigne la ligne de production"
+    ],
+    "en": [
+      "Overhead view: two cloth folders, green and blue, tied by a plum ribbon, next to a leather-bound ledger and a brass paperclip",
+      "Buyer and retiring owner in white coats walking through a small food plant, the owner pointing at the production line"
+    ]
+  },
+  "un-fonds-peut-il-me-forcer-a-vendre": {
+    "cat": "lever-des-fonds",
+    "fr": [
+      "Dirigeante relisant au crayon une épaisse convention d'actionnaires, seule au bout de la table d'une salle de conseil vide",
+      "Dirigeante et son avocate en robe noire attendant sur un banc en bois, dossiers sur les genoux, dans un couloir de palais de justice"
+    ],
+    "en": [
+      "Founder reading a thick shareholders' agreement with a pencil, alone at the end of an empty boardroom table",
+      "Company director and her lawyer in a black robe waiting on a wooden bench, files on their laps, in a courthouse corridor"
+    ]
   }
 }
