@@ -60,6 +60,7 @@ export const articleSlugFrToEn: Record<string, string> = {
   'financement-entreprise-en-difficulte': 'financing-a-company-in-difficulty',
   'holding-de-reprise': 'acquisition-holding-company',
   'un-fonds-peut-il-me-forcer-a-vendre': 'can-a-fund-force-me-to-sell',
+  'business-angel-ou-invest-pme-industrielle': 'business-angel-or-invest-industrial-sme',
 }
 
 /** Réciproque EN → FR (dérivée automatiquement). */

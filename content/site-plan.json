@@ -1444,24 +1444,37 @@
       }
     },
     {
-      "slug": "business-angels-pour-pme-industrielle",
+      "slug": "business-angel-ou-invest-pme-industrielle",
       "categorie": "start-up-et-scale-up",
       "cluster": "c-innovation",
       "type": "face-a-face",
       "owns": [
+        "business angel ou invest pme industrielle",
+        "business angel ou fonds d'investissement",
         "business angel pme industrielle",
-        "réseau business angels wallonie"
+        "business angels avantages et inconvénients"
       ],
       "questions": [
-        "Quel réseau de business angels pour une PME industrielle ?",
-        "Combien un business angel investit-il ?"
+        "Business angel ou invest pour une PME industrielle ?",
+        "Combien de capital cède-t-on à un business angel ?",
+        "Le tax shelter vaut-il pour une PME de plus de dix ans ?",
+        "Peut-on combiner business angel et invest ?"
       ],
-      "status": "planned",
+      "status": "published",
       "priority": 3,
       "persona": "PME industrielle",
       "brands": [
-        "BeAngels"
-      ]
+        "BeAngels",
+        "ORSA",
+        "Namur Invest",
+        "Invest.BW",
+        "finance&invest.brussels",
+        "Réseau Entreprendre Wallonie",
+        "BAN Vlaanderen"
+      ],
+      "localizedPaths": {
+        "en": "/en/blog/start-up-et-scale-up/business-angel-or-invest-industrial-sme"
+      }
     },
     {
       "slug": "un-fonds-peut-il-me-forcer-a-vendre",
