@@ -1559,25 +1559,36 @@
       ]
     },
     {
-      "slug": "vocabulaire-de-la-valorisation",
+      "slug": "dette-nette-et-bfr-normatif",
       "categorie": "comprendre-les-fonds",
       "cluster": "c-comprendre",
-      "type": "info",
+      "type": "pratique",
       "owns": [
-        "valeur d'entreprise dette nette",
-        "multiple d'ebitda pme"
+        "dette nette",
+        "calcul de la dette nette",
+        "dette financière nette",
+        "bfr normatif",
+        "cash free debt free",
+        "locked box"
       ],
       "questions": [
-        "Valeur d'entreprise ou valeur des actions ?",
-        "Quel multiple d'EBITDA pour une PME belge ?"
+        "Valeur d'entreprise ou prix des actions : quel chiffre la lettre d'intention donne-t-elle ?",
+        "Comment calculer la dette nette ?",
+        "Comment se calcule le BFR normatif ?",
+        "Locked box ou comptes de clôture ?"
       ],
-      "status": "planned",
+      "status": "published",
       "priority": 3,
       "persona": "cédant de PME",
       "brands": [
         "Gimv",
-        "ORSA"
-      ]
+        "ORSA",
+        "Wallonie Entreprendre",
+        "Grant Thornton"
+      ],
+      "localizedPaths": {
+        "en": "/en/blog/comprendre-les-fonds/net-debt-and-normalised-working-capital"
+      }
     },
     {
       "slug": "donation-entreprise-wallonie-bruxelles",
