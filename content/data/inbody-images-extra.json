@@ -141,5 +141,38 @@
       "Founder reading a thick shareholders' agreement with a pencil, alone at the end of an empty boardroom table",
       "Company director and her lawyer in a black robe waiting on a wooden bench, files on their laps, in a courthouse corridor"
     ]
+  },
+  "business-angel-ou-invest-pme-industrielle": {
+    "cat": "start-up-et-scale-up",
+    "fr": [
+      "Dirigeante en veste de travail comparant deux dossiers papier ouverts sur un établi en acier, fraiseuses dans l'atelier derrière elle",
+      "Chef d'atelier en bleu de travail présentant une ligne de production neuve à deux visiteurs en manteau, dont une femme qui prend des notes"
+    ],
+    "en": [
+      "Company owner in a work jacket comparing two open paper files on a steel workbench, milling machines in the workshop behind her",
+      "Workshop foreman in blue overalls showing a new production line to two visitors in coats, one of them a woman taking notes"
+    ]
+  },
+  "dette-nette-et-bfr-normatif": {
+    "cat": "comprendre-les-fonds",
+    "fr": [
+      "Dirigeant en cardigan bleu marine relisant au crayon des comptes imprimés à son bureau, lampe en laiton allumée",
+      "Registre ivoire ouvert aux colonnes vierges, carnet de chèques vert, calculatrice, règle en laiton et stylo plume violet sur un bureau en chêne"
+    ],
+    "en": [
+      "Company owner in a navy cardigan rereading printed accounts with a pencil at his desk, brass lamp lit",
+      "Open ivory ledger with blank columns, green cheque book, calculator, brass ruler and violet fountain pen on an oak desk"
+    ]
+  },
+  "sambrinvest-carbon-invest-charleroi": {
+    "cat": "fonds-par-region",
+    "fr": [
+      "Ancienne halle industrielle en briques sous verrière, reconvertie en ateliers d'entreprises avec mezzanine de bureaux ivoire et établis",
+      "Dossiers noués de rubans prune et lampe en laiton sur une table en chêne, terril de Charleroi derrière la fenêtre"
+    ],
+    "en": [
+      "Former brick industrial hall under a glass roof, converted into business workshops with an ivory office mezzanine and workbenches",
+      "Files tied with plum ribbons and a brass lamp on an oak table, a Charleroi slag heap through the window"
+    ]
   }
 }
