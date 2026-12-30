@@ -1726,6 +1726,37 @@
       }
     },
     {
+      "slug": "sambrinvest-carbon-invest-charleroi",
+      "categorie": "fonds-par-region",
+      "cluster": "c-region",
+      "type": "enquete",
+      "owns": [
+        "sambrinvest",
+        "carbon invest charleroi",
+        "sambrinvest charleroi"
+      ],
+      "questions": [
+        "Sambrinvest et Carbon, est-ce la même société ?",
+        "Que cédez-vous à Carbon quand il entre au capital ?",
+        "Qui finance Carbon lui-même ?"
+      ],
+      "status": "published",
+      "priority": 3,
+      "persona": "dirigeant de PME de Charleroi Métropole",
+      "brands": [
+        "Carbon",
+        "Sambrinvest",
+        "EVCC",
+        "ORSA",
+        "IMBC",
+        "Namur Invest",
+        "Wallonie Entreprendre"
+      ],
+      "localizedPaths": {
+        "en": "/en/blog/fonds-par-region/sambrinvest-carbon-charleroi-invest"
+      }
+    },
+    {
       "slug": "spin-off-universitaire",
       "categorie": "start-up-et-scale-up",
       "cluster": "c-innovation",

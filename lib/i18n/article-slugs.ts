@@ -62,6 +62,7 @@ export const articleSlugFrToEn: Record<string, string> = {
   'un-fonds-peut-il-me-forcer-a-vendre': 'can-a-fund-force-me-to-sell',
   'business-angel-ou-invest-pme-industrielle': 'business-angel-or-invest-industrial-sme',
   'dette-nette-et-bfr-normatif': 'net-debt-and-normalised-working-capital',
+  'sambrinvest-carbon-invest-charleroi': 'sambrinvest-carbon-charleroi-invest',
 }
 
 /** Réciproque EN → FR (dérivée automatiquement). */
