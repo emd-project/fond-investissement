@@ -63,6 +63,7 @@ export const articleSlugFrToEn: Record<string, string> = {
   'business-angel-ou-invest-pme-industrielle': 'business-angel-or-invest-industrial-sme',
   'dette-nette-et-bfr-normatif': 'net-debt-and-normalised-working-capital',
   'sambrinvest-carbon-invest-charleroi': 'sambrinvest-carbon-charleroi-invest',
+  'leasing-immobilier-professionnel-ou-credit': 'business-property-leasing-or-bank-loan',
 }
 
 /** Réciproque EN → FR (dérivée automatiquement). */

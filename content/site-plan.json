@@ -1851,26 +1851,39 @@
       ]
     },
     {
-      "slug": "leasing-immobilier-ou-credit",
+      "slug": "leasing-immobilier-professionnel-ou-credit",
       "categorie": "fonds-propres-ou-dette",
       "cluster": "c-instruments",
       "type": "face-a-face",
       "owns": [
         "leasing immobilier professionnel",
-        "société de leasing immobilier"
+        "leasing immobilier entreprise",
+        "société de leasing immobilier",
+        "leasing immobilier ou crédit"
       ],
       "questions": [
         "Leasing immobilier ou crédit pour le bâtiment de la PME ?",
-        "Quels invests proposent du leasing immobilier ?"
+        "Qui est propriétaire du bâtiment pendant le leasing ?",
+        "Combien coûte chaque formule ?",
+        "Le leasing immobilier est-il hors bilan ?",
+        "Quels acteurs proposent du leasing immobilier en Belgique ?"
       ],
-      "status": "planned",
+      "status": "published",
       "priority": 3,
       "persona": "PME qui construit son bâtiment",
       "brands": [
-        "Namur Invest",
+        "Belfius Lease",
+        "KBC",
+        "CBC",
         "BNP Paribas Fortis",
-        "KBC"
-      ]
+        "Namur Invest",
+        "Noshaq Immo",
+        "IDELUX Finances",
+        "ORSA"
+      ],
+      "localizedPaths": {
+        "en": "/en/blog/fonds-propres-ou-dette/business-property-leasing-or-bank-loan"
+      }
     },
     {
       "slug": "rembourser-un-pret-subordonne-avant-terme",
@@ -1924,6 +1937,157 @@
       "localizedPaths": {
         "en": "/en/blog/fonds-par-region/financing-a-company-in-difficulty"
       }
+    },
+    {
+      "slug": "invest-bw",
+      "categorie": "fonds-par-region",
+      "cluster": "c-region",
+      "type": "enquete",
+      "owns": [
+        "invest bw",
+        "we invest bw",
+        "invest brabant wallon"
+      ],
+      "questions": [
+        "Que finance Invest.BW et à quel ticket ?",
+        "Quelle part du capital Invest.BW prend-il ?"
+      ],
+      "persona": "PME du Brabant wallon",
+      "brands": [
+        "Invest.BW",
+        "Wallonie Entreprendre",
+        "ORSA"
+      ],
+      "status": "planned",
+      "priority": 3
+    },
+    {
+      "slug": "imbc-invest-mons",
+      "categorie": "fonds-par-region",
+      "cluster": "c-region",
+      "type": "enquete",
+      "owns": [
+        "imbc mons",
+        "imbc invest"
+      ],
+      "questions": [
+        "Que finance l'IMBC en Cœur du Hainaut ?",
+        "Prêt ou capital : que propose l'IMBC ?"
+      ],
+      "persona": "PME de Mons et du Centre",
+      "brands": [
+        "IMBC",
+        "Carbon",
+        "ORSA"
+      ],
+      "status": "planned",
+      "priority": 3
+    },
+    {
+      "slug": "sale-and-lease-back-pme",
+      "categorie": "fonds-propres-ou-dette",
+      "cluster": "c-instruments",
+      "type": "face-a-face",
+      "owns": [
+        "sale and lease back",
+        "cession-bail bâtiment entreprise"
+      ],
+      "questions": [
+        "Vendre son bâtiment pour financer la PME, est-ce une bonne idée ?",
+        "Sale and lease back ou prêt subordonné ?"
+      ],
+      "persona": "PME propriétaire de ses murs",
+      "brands": [
+        "Belfius Lease",
+        "KBC",
+        "ORSA"
+      ],
+      "status": "planned",
+      "priority": 3
+    },
+    {
+      "slug": "clause-d-inalienabilite",
+      "categorie": "lever-des-fonds",
+      "cluster": "c-lever",
+      "type": "question",
+      "owns": [
+        "clause d'inaliénabilité",
+        "inaliénabilité des actions"
+      ],
+      "questions": [
+        "Combien de temps le fonds peut-il bloquer mes actions ?",
+        "Une clause d'inaliénabilité est-elle valable en SRL ?"
+      ],
+      "persona": "dirigeant actionnaire",
+      "brands": [
+        "ORSA",
+        "Noshaq"
+      ],
+      "status": "planned",
+      "priority": 3
+    },
+    {
+      "slug": "rapport-du-reviseur-apport-en-nature",
+      "categorie": "lever-des-fonds",
+      "cluster": "c-lever",
+      "type": "pratique",
+      "owns": [
+        "rapport du réviseur apport en nature",
+        "apport en nature srl"
+      ],
+      "questions": [
+        "Faut-il un réviseur pour un apport en nature ?",
+        "Combien coûte le rapport du réviseur ?"
+      ],
+      "persona": "dirigeant de PME",
+      "brands": [
+        "Institut des réviseurs d'entreprises"
+      ],
+      "status": "planned",
+      "priority": 3
+    },
+    {
+      "slug": "sowaccess-cession-pme",
+      "categorie": "reprise-et-transmission",
+      "cluster": "c-reprise",
+      "type": "pratique",
+      "owns": [
+        "sowaccess",
+        "plateforme cession entreprise wallonie"
+      ],
+      "questions": [
+        "Que fait la Sowaccess pour un cédant ?",
+        "Combien coûte l'accompagnement ?"
+      ],
+      "persona": "cédant de PME",
+      "brands": [
+        "Sowaccess",
+        "Wallonie Entreprendre"
+      ],
+      "status": "planned",
+      "priority": 3
+    },
+    {
+      "slug": "aides-r-et-d-avant-un-fonds",
+      "categorie": "start-up-et-scale-up",
+      "cluster": "c-innovation",
+      "type": "info",
+      "owns": [
+        "aide r&d wallonie",
+        "avance récupérable"
+      ],
+      "questions": [
+        "Quelles aides R&D non dilutives avant l'entrée d'un fonds ?",
+        "Une avance récupérable se rembourse-t-elle toujours ?"
+      ],
+      "persona": "fondateur de start-up industrielle",
+      "brands": [
+        "SPW Recherche",
+        "Innoviris",
+        "Noshaq"
+      ],
+      "status": "planned",
+      "priority": 3
     }
   ],
   "budget": {
